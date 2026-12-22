@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/harshini2401051">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=1000&color=DC2626&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Harshini+M+S;Third-Year+CSE+Student+at+SREC%2C+Coimbatore;Web+Development+%7C+Deep+Learning+%7C+Embedded+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Harshini+M+S;Third-Year+CSE+Student+at+SREC;Web+%C2%B7+Deep+Learning+%C2%B7+Embedded+Systems" alt="Typing SVG" />
 </a>
 
 <br />
@@ -84,6 +84,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Embedded_C-8051_%7C_ARM7_LPC2148-DC2626?style=for-the-badge&labelColor=0a0a0a" alt="Embedded C" />
   <img src="https://img.shields.io/badge/Keil_%26_Proteus-Simulation-111111?style=for-the-badge&labelColor=0a0a0a" alt="Keil and Proteus" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Jira-Project_Tracking-111111?style=for-the-badge&labelColor=0a0a0a" alt="Jira" />
   <img src="https://img.shields.io/badge/WinRunner-Testing-111111?style=for-the-badge&labelColor=0a0a0a" alt="WinRunner" />
 </p>
